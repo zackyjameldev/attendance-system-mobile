@@ -1,0 +1,333 @@
+import { StyleSheet } from 'react-native';
+import { COLORS, SPACING, RADIUS, SHADOW } from '../constants/theme';
+
+export const styles = StyleSheet.create({
+  safeArea: {
+    flex: 1,
+    backgroundColor: COLORS.background,
+  },
+  container: {
+    flex: 1,
+    backgroundColor: COLORS.background,
+  },
+  scrollView: {
+    flex: 1,
+    paddingHorizontal: SPACING.md,
+    paddingBottom: SPACING.xl,
+  },
+  heroSurface: {
+    paddingHorizontal: SPACING.lg,
+    paddingVertical: SPACING.xl,
+    backgroundColor: COLORS.primary,
+    borderBottomLeftRadius: RADIUS.lg,
+    borderBottomRightRadius: RADIUS.lg,
+  },
+  heroTitle: {
+    fontSize: 32,
+    fontWeight: '700',
+    color: COLORS.surface,
+  },
+  heroSubtitle: {
+    marginTop: SPACING.sm,
+    fontSize: 16,
+    color: '#FFF4DC',
+  },
+  authWrapper: {
+    flex: 1,
+    paddingHorizontal: SPACING.lg,
+    paddingTop: SPACING.xl,
+  },
+  authCard: {
+    marginTop: -SPACING.xl,
+    backgroundColor: COLORS.surface,
+    borderRadius: RADIUS.lg,
+    padding: SPACING.lg,
+    ...SHADOW.card,
+  },
+  title: {
+    fontSize: 26,
+    fontWeight: '700',
+    color: COLORS.text,
+    textAlign: 'center',
+  },
+  subtitle: {
+    fontSize: 16,
+    color: COLORS.muted,
+    textAlign: 'center',
+    marginBottom: SPACING.lg,
+  },
+  inputLabel: {
+    fontSize: 14,
+    color: COLORS.muted,
+    marginBottom: SPACING.xs,
+    marginTop: SPACING.sm,
+  },
+  input: {
+    backgroundColor: COLORS.primaryMuted,
+    borderRadius: RADIUS.md,
+    paddingHorizontal: SPACING.md,
+    paddingVertical: SPACING.sm,
+    borderWidth: 1,
+    borderColor: COLORS.primary,
+    color: COLORS.text,
+  },
+  button: {
+    backgroundColor: COLORS.primary,
+    borderRadius: RADIUS.md,
+    paddingVertical: SPACING.md,
+    alignItems: 'center',
+    marginTop: SPACING.lg,
+  },
+  buttonSecondary: {
+    backgroundColor: COLORS.secondary,
+  },
+  buttonDisabled: {
+    opacity: 0.6,
+  },
+  buttonText: {
+    color: COLORS.surface,
+    fontSize: 16,
+    fontWeight: '600',
+  },
+  header: {
+    backgroundColor: COLORS.surface,
+    paddingHorizontal: SPACING.md,
+    paddingVertical: SPACING.md,
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+    borderBottomWidth: 1,
+    borderBottomColor: COLORS.border,
+  },
+  headerTitle: {
+    fontSize: 20,
+    fontWeight: '700',
+    color: COLORS.text,
+  },
+  headerSubtitle: {
+    color: COLORS.muted,
+    marginTop: 4,
+    fontSize: 13,
+  },
+  headerActions: {
+    flexDirection: 'row',
+    alignItems: 'center',
+  },
+  logoutButton: {
+    padding: SPACING.xs,
+  },
+  logoutText: {
+    color: COLORS.secondary,
+    fontSize: 16,
+    fontWeight: '600',
+  },
+  backButton: {
+    color: COLORS.primary,
+    fontSize: 16,
+    fontWeight: '600',
+  },
+  sectionHeader: {
+    marginTop: SPACING.lg,
+    marginBottom: SPACING.sm,
+    paddingHorizontal: SPACING.md,
+  },
+  sectionTitle: {
+    fontSize: 18,
+    fontWeight: '700',
+    color: COLORS.text,
+  },
+  sectionDescription: {
+    color: COLORS.muted,
+    marginTop: 4,
+  },
+  fieldCard: {
+    backgroundColor: COLORS.surface,
+    borderRadius: RADIUS.md,
+    padding: SPACING.lg,
+    marginBottom: SPACING.md,
+    borderWidth: 1,
+    borderColor: COLORS.border,
+    ...SHADOW.card,
+  },
+  activeCard: {
+    borderColor: COLORS.secondary,
+  },
+  fieldName: {
+    fontSize: 18,
+    fontWeight: '700',
+    color: COLORS.text,
+    marginBottom: SPACING.xs,
+  },
+  fieldSubtext: {
+    fontSize: 14,
+    color: COLORS.muted,
+  },
+  cardMetaRow: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    marginTop: SPACING.sm,
+  },
+  cardMeta: {
+    fontSize: 13,
+    color: COLORS.muted,
+  },
+  cardMetaAccent: {
+    fontWeight: '600',
+    color: COLORS.secondary,
+  },
+  activeBadge: {
+    marginTop: SPACING.sm,
+    alignSelf: 'flex-start',
+    backgroundColor: COLORS.secondaryMuted,
+    color: COLORS.secondary,
+    fontWeight: '700',
+    paddingHorizontal: SPACING.sm,
+    paddingVertical: 6,
+    borderRadius: RADIUS.sm,
+  },
+  emptyState: {
+    padding: SPACING.lg,
+    alignItems: 'center',
+  },
+  emptyText: {
+    textAlign: 'center',
+    color: COLORS.muted,
+    marginTop: SPACING.sm,
+  },
+  studentCard: {
+    backgroundColor: COLORS.surface,
+    borderRadius: RADIUS.md,
+    padding: SPACING.md,
+    marginBottom: SPACING.md,
+    borderWidth: 1,
+    borderColor: COLORS.border,
+    ...SHADOW.card,
+  },
+  studentHeader: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+  },
+  studentName: {
+    fontSize: 16,
+    fontWeight: '700',
+    color: COLORS.text,
+  },
+  studentEmail: {
+    fontSize: 13,
+    color: COLORS.muted,
+    marginBottom: SPACING.sm,
+  },
+  checkbox: {
+    borderRadius: RADIUS.sm,
+    paddingVertical: SPACING.sm,
+    paddingHorizontal: SPACING.md,
+    alignItems: 'center',
+    backgroundColor: COLORS.primaryMuted,
+    borderWidth: 1,
+    borderColor: COLORS.primary,
+  },
+  checkboxChecked: {
+    backgroundColor: COLORS.secondary,
+    borderColor: COLORS.secondary,
+  },
+  checkboxText: {
+    color: COLORS.text,
+    fontWeight: '600',
+  },
+  checkboxTextChecked: {
+    color: COLORS.surface,
+  },
+  fieldInfo: {
+    backgroundColor: COLORS.primaryMuted,
+    padding: SPACING.md,
+    borderRadius: RADIUS.md,
+    marginBottom: SPACING.md,
+    borderWidth: 1,
+    borderColor: COLORS.primary,
+  },
+  subjectCard: {
+    backgroundColor: COLORS.surface,
+    borderRadius: RADIUS.md,
+    padding: SPACING.md,
+    marginBottom: SPACING.md,
+    borderWidth: 1,
+    borderColor: COLORS.border,
+    ...SHADOW.card,
+  },
+  subjectName: {
+    fontSize: 18,
+    fontWeight: '700',
+    color: COLORS.text,
+  },
+  subjectInfo: {
+    fontSize: 14,
+    color: COLORS.muted,
+    marginBottom: SPACING.xs,
+  },
+  teacherName: {
+    fontSize: 13,
+    color: COLORS.text,
+    fontWeight: '600',
+    marginBottom: SPACING.sm,
+  },
+  attendanceCard: {
+    backgroundColor: COLORS.backgroundAlt,
+    borderRadius: RADIUS.sm,
+    padding: SPACING.sm,
+    marginTop: SPACING.sm,
+  },
+  attendanceTitle: {
+    fontSize: 15,
+    fontWeight: '700',
+    color: COLORS.text,
+  },
+  attendanceRate: {
+    fontSize: 14,
+    color: COLORS.secondary,
+  },
+  attendanceDetails: {
+    fontSize: 12,
+    color: COLORS.muted,
+  },
+  pill: {
+    backgroundColor: COLORS.surface,
+    borderRadius: 999,
+    paddingHorizontal: SPACING.md,
+    paddingVertical: SPACING.xs,
+    borderWidth: 1,
+    borderColor: COLORS.border,
+    alignSelf: 'flex-start',
+  },
+  pillText: {
+    color: COLORS.muted,
+    fontWeight: '600',
+  },
+  statsRow: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    gap: SPACING.sm,
+    marginBottom: SPACING.lg,
+  },
+  statCard: {
+    flex: 1,
+    backgroundColor: COLORS.surface,
+    borderRadius: RADIUS.md,
+    paddingVertical: SPACING.sm,
+    paddingHorizontal: SPACING.md,
+    borderWidth: 1,
+    borderColor: COLORS.border,
+    alignItems: 'center',
+  },
+  statLabel: {
+    fontSize: 12,
+    color: COLORS.muted,
+    marginBottom: 4,
+  },
+  statValue: {
+    fontSize: 20,
+    fontWeight: '700',
+    color: COLORS.text,
+  },
+});
+
